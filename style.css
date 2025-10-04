@@ -1,0 +1,798 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (orientation: landscape) {
+    body {
+        background-color: black;
+        overflow-x: hidden;
+    }
+
+    .main {
+        background-image: url("C:/Sigma Web Developemt Course/netflix clone/assests/images/Netflix Indian Movies and Web Series.jpeg");
+        background-position: center center;
+        background-size: max(1200px, 100vw);
+        background-repeat: no-repeat;
+        height: 70vh;
+        position: relative;
+        overflow:visible
+    }
+
+    .main .box {
+        height: 70vh;
+        width: 100%;
+        opacity: 0.69;
+        background-color: black;
+        position: absolute;
+        top: 0;
+    }
+
+    .main nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 60vw;
+        margin: auto;
+        height: 62px;
+    }
+
+    .main nav span img {
+        color: red;
+        width: 114px;
+        position: relative;
+        z-index: 10;
+    }
+
+    .main nav button {
+        position: relative;
+        z-index: 10;
+    }
+
+    .hero {
+        height: calc(100% - 62px);
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        color: white;
+        position: relative;
+        gap: 16px;
+        padding: 0 30px;
+    }
+
+    .hero> :nth-child(1) {
+        font-weight: 1000;
+        text-align: center;
+        font-size: 40px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 24px;
+        text-align: center;
+        font-size: 400;
+    }
+
+    .hero> :nth-child(3) {
+        text-align: center;
+        font-size: 20px;
+        font-size: 400;
+    }
+
+    .btn {
+        padding: 8px 24px;
+        background-color: rgba(248, 243, 243, 0.007);
+        border: none;
+        border-radius: 5px;
+        color: white;
+        border: 1px solid white;
+        cursor: pointer;
+        transition: all 0.05s;
+    }
+    
+    .btn-red {
+        background-color: red;
+        color: white;
+        padding: 10px 24px;
+        border: none;
+        margin-left: 5px;
+        font-weight: 700;
+        transition: all 0.05s;
+    }
+    .btn-red:hover{
+        background-color: rgb(116, 0, 0);
+    }
+    
+    .btn-red-sm {
+        background-color: red;
+        padding: 8px 24px;
+        color: white;
+        transition: all 0.05s;
+        border: 1px solid red;
+    }
+    
+    .main input {
+        border: none;
+        border-radius: 5px;
+        background-color: rgba(22, 22, 22, 0.7);
+        border: 1.5px solid rgb(255, 255, 255, 0.4);
+        margin-right: 5px;
+        font-size: 10px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 30px;
+        padding-right: 100px;
+        font-weight: 1000px;
+        color: white;
+        transition: all 0.1s;
+    }
+    
+    .hero-buttons {
+        display: flex;
+    }
+    .first {
+        display: flex;
+        justify-content: center;
+        margin: auto;
+        color: white;
+        max-width: 70vw;
+        align-items: center;
+    }
+
+    .first .text .line1 {
+        font-size: 30px;
+        font-weight: 900;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-bottom: 10px;
+    }
+
+    .first .text .line2 {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .first .secImg {
+        position: relative;
+        display: inline-block;
+    }
+
+    .first .secImg img {
+        position: relative;
+        width: 30vw;
+        z-index: 10;
+    }
+
+    .first .secImg video {
+        position: absolute;
+        top: 20%;
+        left: 13%;
+        width: 74%;
+        height: 59%;
+        object-fit: cover;
+        z-index: 5;
+    }
+    .separation {
+        height: 7px;
+        background-color: rgb(34, 34, 34);
+        position: relative;
+        z-index: 11;
+    }
+    .second {
+        display: flex;
+        justify-content: center;
+        margin: auto;
+        color: white;
+        max-width: 70vw;
+        align-items: center;
+    }
+
+    .second .secImg img {
+        position: relative;
+        width: 30vw;
+        z-index: 10;
+    }
+    .third .secImg video {
+        position: absolute;
+        top: 18%;
+        left: 13%;
+        width: 74%;
+        height: 59%;
+        object-fit: cover;
+        z-index: 5;
+    }
+
+    .second .text .line1 {
+        font-size: 30px;
+        font-weight: 900;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-bottom: 10px;
+        color: white;
+    }
+
+    .second .text .line2 {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+    }
+
+    .faq {
+        background-color: black;
+        font-size: 24px;
+    }
+
+    .faq h2 {
+        color: white;
+        text-align: center;
+        padding: 34px;
+        font-size: 42px;
+    }
+
+    .faqbox {
+        display: flex;
+        background-color: #2d2d2d;
+        padding: 24px;
+        max-width: 60vw;
+        margin: 34px auto;
+        cursor: pointer;
+        color: white;
+        justify-content: space-between;
+        transition: all 0.4s;
+    }
+
+    .faqbox:hover {
+        background-color: #1b1b1b;
+        transform: scale(1.04);
+    }
+
+    .faqbox svg {
+        color: white;
+    }
+
+    .downtext {
+        color: white;
+        text-align: center;
+        font-size: 17px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    
+    .downtext input {
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding: 15px;
+        padding-right: 100px;
+        background-color: rgba(22, 22, 22, 0.596);
+        margin-top: 20px;
+        color: white;
+        cursor: pointer;
+        border-radius: 5px;
+        transition: all 0.1s;
+    }
+
+    .downtext button {
+        background-color: red;
+        cursor: pointer;
+        color: white;
+        padding: 16.5px;
+        padding-bottom: 17px;
+        border: red;
+        margin-top: 20px;
+        margin-bottom: 60px;
+        border-radius: 5px;
+    }
+    .downtext input:hover,.hero-buttons input:hover, .btn-red-sm:hover,.btn:hover{
+        border: 2px solid white;
+    }
+
+
+    footer {
+        justify-content: space-around;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .questions {
+        margin-top: 50px;
+        margin-bottom: 30px;
+        font-size: 18px;
+        color: white;
+        position: relative;
+        left: 8.2%;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        text-align: center;
+        position: relative;
+        left: 0%;
+    }
+
+    .footergrid {
+        display: grid;
+        grid-template-areas: "g1 g2 g3 g4"
+            "g5 g6 g7 g8"
+            "g9 g10 g11 g12"
+            "g13 g14 g15 g16"
+            "g17 g18 g19 g20";
+        color: white;
+        row-gap: 15px;
+        justify-content: space-around;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .c1 {
+        grid-area: g1;
+    }
+
+    .c2 {
+        grid-area: g2;
+    }
+
+    .c3 {
+        grid-area: g3;
+    }
+
+    .c4 {
+        grid-area: g4;
+    }
+
+    .c5 {
+        grid-area: g5;
+    }
+
+    .c6 {
+        grid-area: g6;
+    }
+
+    .c7 {
+        grid-area: g7;
+    }
+
+    .c8 {
+        grid-area: g8;
+    }
+
+    .c9 {
+        grid-area: g9;
+    }
+
+    .c10 {
+        grid-area: g10;
+    }
+
+    .c11 {
+        grid-area: g11;
+    }
+
+    .c12 {
+        grid-area: g12;
+    }
+
+    .c13 {
+        grid-area: g13;
+    }
+
+    .c14 {
+        grid-area: g14;
+    }
+
+    .c15 {
+        grid-area: g15;
+    }
+
+    .c16 {
+        grid-area: g16;
+    }
+
+    .c17 {
+        grid-area: g17;
+    }
+
+    .c18 {
+        grid-area: g18;
+    }
+
+    .c19 {
+        grid-area: g19;
+    }
+
+    .c20 {
+        grid-area: g20;
+        margin-bottom: 20px;
+    }
+
+    footer a {
+        color: white;
+        text-decoration: underline;
+        text-decoration-color: white;
+    }
+    footer a:active{
+        color: red;
+        text-decoration-color: white;
+    }
+}
+
+@media screen and (orientation: portrait) {
+    body {
+        background-color: black;
+        overflow-x: hidden;
+    }
+
+    .main {
+        background-image: url("C:/Sigma Web Developemt Course/netflix clone/assests/images/Netflix Indian Movies and Web Series.jpeg");
+        background-position: center center;
+        background-size: max(1200px, 100vw);
+        background-repeat: no-repeat;
+        height: 70vh;
+        position: relative;
+    }
+
+    .main .box {
+        height: 70vh;
+        width: 100%;
+        opacity: 0.69;
+        background-color: black;
+        position: absolute;
+        top: 0;
+    }
+
+    .main nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 60vw;
+        margin: auto;
+        height: 62px;
+    }
+
+    .main nav span img {
+        color: red;
+        width: 114px;
+        position: relative;
+        z-index: 10;
+    }
+
+    .main nav button {
+        position: relative;
+        z-index: 10;
+    }
+
+    .hero {
+        height: calc(100% - 62px);
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        color: white;
+        position: relative;
+        gap: 16px;
+        padding: 0 30px;
+    }
+
+    .hero> :nth-child(1) {
+        font-weight: 1000;
+        text-align: center;
+        font-size: 40px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 24px;
+        text-align: center;
+        font-size: 400;
+    }
+
+    .hero> :nth-child(3) {
+        text-align: center;
+        font-size: 20px;
+        font-size: 400;
+    }
+
+    .btn {
+        padding: 8px 24px;
+        background-color: rgba(248, 243, 243, 0.007);
+        border: none;
+        border-radius: 5px;
+        color: white;
+        border: 1px solid white;
+        cursor: pointer;
+    }
+
+    .btn-red {
+        background-color: red;
+        color: white;
+        padding: 10px 24px;
+        border: none;
+        margin-left: 5px;
+        font-weight: 700;
+    }
+
+    .btn-red-sm {
+        border: none;
+        background-color: red;
+        padding: 8px 24px;
+        color: white;
+        border: 1px solid rgb(255, 0, 0);
+    }
+
+    .main input {
+        border: none;
+        border-radius: 5px;
+        background-color: rgba(22, 22, 22, 0.7);
+        border: 1.5px solid rgb(255, 255, 255, 0.4);
+        margin-right: 5px;
+        font-size: 10px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 30px;
+        padding-right: 100px;
+        font-weight: 1000px;
+        color: white;
+    }
+
+    .hero-buttons {
+        display: flex;
+    }
+
+    .first {
+        justify-content: center;
+        margin: auto;
+        color: white;
+        max-width: 70vw;
+        align-items: center;
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .first .text .line1 {
+        font-size: 30px;
+        font-weight: 900;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-bottom: 10px;
+    }
+
+    .first .text .line2 {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .first .secImg {
+        position: relative;
+        display: inline-block;
+    }
+
+    .first .secImg img {
+        position: relative;
+        width: 30vw;
+        z-index: 10;
+    }
+
+    .first .secImg video {
+        position: absolute;
+        top: 21%;
+        left: 13%;
+        width: 74%;
+        height: 59%;
+        object-fit: cover;
+        z-index: 5;
+    }
+
+    .separation {
+        height: 7px;
+        background-color: rgb(34, 34, 34);
+        position: relative;
+        z-index: 11;
+    }
+
+    .second {
+        
+        justify-content: center;
+        margin: auto;
+        color: white;
+        max-width: 70vw;
+        align-items: center;
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .second .secImg img {
+        position: relative;
+        width: 30vw;
+        z-index: 10;
+    }
+
+    .second .text .line1 {
+        font-size: 30px;
+        font-weight: 900;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-bottom: 10px;
+        color: white;
+    }
+
+    .second .text .line2 {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: white;
+    }
+
+    .faq {
+        background-color: black;
+        font-size: 24px;
+    }
+
+    .faq h2 {
+        color: white;
+        text-align: center;
+        padding: 34px;
+        font-size: 32px;
+    }
+
+    .faqbox {
+        display: flex;
+        background-color: #2d2d2d;
+        padding: 14px;
+        max-width: 60vw;
+        margin: 14px auto;
+        cursor: pointer;
+        color: white;
+        justify-content: space-between;
+        transition: all 0.4s;
+        font-size: 17px;
+    }
+
+    .faqbox:hover {
+        background-color: #1b1b1b;
+        transform: scale(1.04);
+    }
+
+    .faqbox svg {
+        color: white;
+    }
+
+    .downtext {
+        color: white;
+        text-align: center;
+        font-size: 17px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .downtext input {
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding: 15px;
+        padding-right: 100px;
+        background-color: rgba(22, 22, 22, 0.596);
+        margin-top: 20px;
+        color: white;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    .downtext button {
+        background-color: red;
+        cursor: pointer;
+        color: white;
+        padding: 16.5px;
+        padding-bottom: 17px;
+        border: red;
+        margin-top: 20px;
+        margin-bottom: 60px;
+        border-radius: 5px;
+    }
+
+    footer {
+        justify-content: space-around;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .questions {
+        margin-top: 50px;
+        margin-bottom: 30px;
+        font-size: 18px;
+        color: white;
+        position: relative;
+        left: 8.2%;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        text-align: center;
+        position: relative;
+        left: 0%;
+    }
+
+    .footergrid {
+        text-align: center;
+        display: grid;
+        grid-template-areas: "g1 g2 g3 g4"
+            "g5 g6 g7 g8"
+            "g9 g10 g11 g12"
+            "g13 g14 g15 g16"
+            "g17 g18 g19 g20";
+        color: white;
+        row-gap: 15px;
+        justify-content: space-around;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .c1 {
+        grid-area: g1;
+    }
+
+    .c2 {
+        grid-area: g2;
+    }
+
+    .c3 {
+        grid-area: g3;
+    }
+
+    .c4 {
+        grid-area: g4;
+    }
+
+    .c5 {
+        grid-area: g5;
+    }
+
+    .c6 {
+        grid-area: g6;
+    }
+
+    .c7 {
+        grid-area: g7;
+    }
+
+    .c8 {
+        grid-area: g8;
+    }
+
+    .c9 {
+        grid-area: g9;
+    }
+
+    .c10 {
+        grid-area: g10;
+    }
+
+    .c11 {
+        grid-area: g11;
+    }
+
+    .c12 {
+        grid-area: g12;
+    }
+
+    .c13 {
+        grid-area: g13;
+    }
+
+    .c14 {
+        grid-area: g14;
+    }
+
+    .c15 {
+        grid-area: g15;
+    }
+
+    .c16 {
+        grid-area: g16;
+    }
+
+    .c17 {
+        grid-area: g17;
+    }
+
+    .c18 {
+        grid-area: g18;
+    }
+
+    .c19 {
+        grid-area: g19;
+    }
+
+    .c20 {
+        grid-area: g20;
+        margin-bottom: 20px;
+    }
+
+    footer a {
+        color: white;
+        text-decoration: underline;
+        text-decoration-color: white;
+    }
+    footer a:active{
+        color: red;
+        text-decoration-color: white;
+    }
+}
